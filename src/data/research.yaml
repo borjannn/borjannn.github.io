@@ -45,7 +45,7 @@
   group: forthcoming
   featured: true
   title: "Deciding DFA Equivalence with LLMs: Effects of Witness Depth and Representation"
-  people: Borjan Dimeski, Andrej Petkovski, Marija Mihova
+  people: Andrej Petkovski, Borjan Dimeski, Marija Mihova
   when: { en: "TELFOR 2026, Belgrade", mk: "TELFOR 2026, Белград" }
   text:
     en: Can language models tell two simple machines apart? A preregistered study with 2,400 automatically graded answers.
