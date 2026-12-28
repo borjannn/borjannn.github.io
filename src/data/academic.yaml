@@ -1,6 +1,7 @@
 # Groups: education, awards, teaching, projects.
 - id: bsc
   group: education
+  featured: true
   title: { en: BSc in Computer Science, mk: Додипломски студии по компјутерски науки }
   when: { en: "October 2023 to June 2027 (expected)", mk: "Октомври 2023 до јуни 2027 (очекувано)" }
   text:
