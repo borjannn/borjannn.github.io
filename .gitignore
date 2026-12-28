@@ -1,0 +1,19 @@
+# Private: never publish
+borjan-docs/
+content-notes.md
+design-options/
+.env
+.env.*
+!.env.example
+.claude/
+
+# Build output and dependencies
+node_modules/
+dist/
+.astro/
+
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

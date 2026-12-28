@@ -1,0 +1,61 @@
+# Groups: education, awards, teaching, projects.
+- id: bsc
+  group: education
+  title: { en: BSc in Computer Science, mk: Додипломски студии по компјутерски науки }
+  when: { en: "October 2023 to June 2027 (expected)", mk: "Октомври 2023 до јуни 2027 (очекувано)" }
+  text:
+    en: Faculty of Computer Science and Engineering (FINKI), Ss. Cyril and Methodius University in Skopje. Grade average 10.00 out of 10.
+    mk: Факултет за информатички науки и компјутерско инженерство (ФИНКИ), Универзитет „Св. Кирил и Методиј“ во Скопје. Просек 10,00.
+- id: ielts
+  group: education
+  title: { en: "IELTS Academic, 8.5 overall", mk: "IELTS Academic, вкупно 8,5" }
+  text: { en: English at level C2. Macedonian is my first language., mk: Англиски на ниво C2. Мајчин јазик ми е македонскиот. }
+
+- id: first-of-998
+  group: awards
+  title: { en: First of 998 students in my generation, mk: Прво место меѓу 998 студенти во генерацијата }
+  when: { en: November 2026, mk: Ноември 2026 }
+  text: { en: "Ranked by grade average, which is 10.00 out of 10.", mk: "Рангирање според просекот, кој изнесува 10,00." }
+- id: finki-award
+  group: awards
+  title: { en: FINKI Award for Outstanding Academic Achievement, mk: Признание од ФИНКИ за исклучителен академски успех }
+  when: { en: 2025 and 2026, mk: 2025 и 2026 }
+- id: merit-scholarship
+  group: awards
+  title: { en: Government Merit Scholarship, mk: Државна стипендија за успех }
+  when: { en: "2024, 2025 and 2026", mk: "2024, 2025 и 2026" }
+
+- id: teaching-assistant
+  group: teaching
+  featured: true
+  title: { en: Laboratory teaching assistant at FINKI, mk: Демонстратор на лабораториски вежби на ФИНКИ }
+  when: { en: Academic year 2026/27, mk: Учебна 2026/27 година }
+  text:
+    en: Six groups a week in Advanced Programming (Java) and Web Programming (Spring Boot), plus extra tutoring at the faculty’s FocusLab.
+    mk: Шест групи неделно по Напредно програмирање (Java) и Веб програмирање (Spring Boot), и дополнителни часови во FocusLab на факултетот.
+
+- id: sepsis
+  group: projects
+  featured: true
+  title: { en: Early warning for sepsis, mk: Рано предупредување за сепса }
+  when: { en: "2026, with Andrej Petkovski", mk: "2026, со Андреј Петковски" }
+  text:
+    en: A data warehouse and prediction models built on the hourly records of about 40,000 intensive care patients.
+    mk: Складиште на податоци и модели за предвидување, изградени врз записи по час за околу 40.000 пациенти на интензивна нега.
+  url: https://github.com/borjannn/sepsis-prediction-data-pipeline
+- id: drug-interactions
+  group: projects
+  featured: true
+  title: { en: How serious is a drug interaction?, mk: Колку е сериозна интеракцијата меѓу лекови? }
+  when: "2026"
+  text:
+    en: Graph neural networks that predict how severe the interaction between two drugs is. They beat the challenge’s reference solution in cross-validation.
+    mk: Графовски невронски мрежи што предвидуваат колку е сериозна интеракцијата меѓу два лека. При вкрстена валидација се подобри од референтното решение на предизвикот.
+- id: er-grader
+  group: projects
+  featured: true
+  title: { en: Automatic grading of database diagrams, mk: Автоматско оценување дијаграми за бази на податоци }
+  when: { en: "January to August 2026, team project", mk: "Јануари до август 2026, тимски проект" }
+  text:
+    en: Compares students’ ER diagrams with a reference solution and finds what is missing, extra or wrong.
+    mk: Ги споредува ER-дијаграмите на студентите со референтно решение и наоѓа што недостига, што е вишок и што е погрешно.

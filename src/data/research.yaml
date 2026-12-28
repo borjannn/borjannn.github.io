@@ -1,0 +1,92 @@
+# Each entry needs a unique id and a group: published, forthcoming or ongoing.
+# featured: true also shows it on the home page.
+- id: parallel-recommendations
+  group: published
+  featured: true
+  title: Scalable Parallel Framework for Recommendation Systems based on User-Item Interaction Graphs
+  people: Borjan Dimeski, Vladimir Zdraveski
+  when: { en: "IEEE ICAI 2026, Varna", mk: "IEEE ICAI 2026, Варна" }
+  text:
+    en: Random walks on user-item graphs, run in parallel. About 15 times faster with OpenMP than the sequential version.
+    mk: Случајни прошетки низ графови од корисници и производи, извршени паралелно. Со OpenMP околу 15 пати побрзо од секвенцијалната верзија.
+  url: https://doi.org/10.1109/icai71882.2026.11821731
+- id: hamiltonian-tsp
+  group: published
+  featured: true
+  title: Can Large Language Models Solve the Hamiltonian Cycle and Traveling Salesman Problems? A Verification-Driven Study with Exact Algorithms
+  people: Borjan Dimeski, Ilija Bonevski, Marija Mihova, Tomi Bogoeski
+  when: { en: "CIIT 2026, Struga", mk: "CIIT 2026, Струга" }
+  text:
+    en: Checks the answers of language models against exact algorithms on two classic hard problems.
+    mk: Ги проверува одговорите на јазичните модели со точни алгоритми на два класични тешки проблеми.
+  url: https://www.researchgate.net/publication/415539159_Can_Large_Language_Models_Solve_the_Hamiltonian_Cycle_and_Traveling_Salesman_Problems_A_Verification-Driven_Study_with_Exact_Algorithms
+- id: uno
+  group: published
+  featured: true
+  title: "Modeling UNO as a Stochastic Process: A Monte Carlo and Distributional Study"
+  people: Borjan Dimeski, Verica Bakeva, Aleksandra Popovska-Mitrovikj
+  when: { en: "CIIT 2026, Struga", mk: "CIIT 2026, Струга" }
+  text:
+    en: Simulates the card game UNO to study how its games play out.
+    mk: Симулации на играта со карти УНО за да се проучи како се одвиваат партиите.
+  url: https://www.researchgate.net/publication/419906113_Modeling_UNO_as_a_Stochastic_Process_A_Monte_Carlo_and_Distributional_Study
+- id: hamiltonian-benchmark
+  group: published
+  featured: true
+  title: "Testing Large Language Models on the Hamiltonian Cycle Problem: A Verification-Based Benchmark Study"
+  people: Jovan Mihov, Borjan Dimeski, Marija Mihova
+  when: { en: "CIIT 2026, Struga", mk: "CIIT 2026, Струга" }
+  text:
+    en: A benchmark in which every answer can be checked automatically.
+    mk: Збир на тестови во кој секој одговор може автоматски да се провери.
+  url: https://www.researchgate.net/publication/415539080_Testing_Large_Language_Models_on_the_Hamiltonian_Cycle_Problem_A_Verification-Based_Benchmark_Study
+
+- id: dfa-equivalence
+  group: forthcoming
+  featured: true
+  title: "Deciding DFA Equivalence with LLMs: Effects of Witness Depth and Representation"
+  people: Borjan Dimeski, Andrej Petkovski, Marija Mihova
+  when: { en: "TELFOR 2026, Belgrade", mk: "TELFOR 2026, Белград" }
+  text:
+    en: Can language models tell two simple machines apart? A preregistered study with 2,400 automatically graded answers.
+    mk: Можат ли јазичните модели да разликуваат два едноставни автомати? Однапред регистрирана студија со 2.400 автоматски оценети одговори.
+- id: instruction-corpus
+  group: forthcoming
+  title: "Towards a Macedonian Instruction-Tuning Corpus: A Pipeline from Public Datasets to a Chat Template"
+  people: Borjan Dimeski, Borjan Gjorgjievski, Dimitar Peshevski
+  when: { en: "ICT Innovations 2026, Struga, workshop paper", mk: "ICT Innovations 2026, Струга, труд на работилница" }
+  text:
+    en: Turns public instruction datasets into training data for Macedonian language models.
+    mk: Јавни збирки со инструкции ги претвора во податоци за обука на македонски јазични модели.
+- id: educational-content
+  group: forthcoming
+  title: A Human-in-the-Loop Generative AI Pipeline for Macedonian Educational Content Production
+  people: Andrej Petkovski, Borjan Dimeski, Borjan Gjorgjievski, M. Stojcheva, I. Mishkovski
+  when: { en: "ICT Innovations 2026, Struga, workshop paper", mk: "ICT Innovations 2026, Струга, труд на работилница" }
+  text:
+    en: Generative AI helps to produce teaching material in Macedonian, with people in the loop.
+    mk: Генеративна вештачка интелигенција помага во изработката на наставни содржини на македонски, со човек во процесот.
+
+- id: risk-ambiguity
+  group: ongoing
+  featured: true
+  title: { en: Risk and ambiguity in language models, mk: Ризик и неизвесност кај јазичните модели }
+  when: { en: Since August 2026, mk: Од август 2026 }
+  people: { en: "With Andrej Petkovski, Dimitar Peshevski and Ilinka Ivanoska", mk: "Со Андреј Петковски, Димитар Пешевски и Илинка Иваноска" }
+  text:
+    en: Like people, the models we tested tend to avoid options with unknown odds. A collaboration between FINKI and the Macedonian Academy of Sciences and Arts.
+    mk: Како и луѓето, моделите што ги тестиравме се склони да избегнуваат опции со непознати шанси. Соработка меѓу ФИНКИ и Македонската академија на науките и уметностите.
+- id: machine-translation
+  group: ongoing
+  title: { en: English to Macedonian machine translation, mk: Машински превод од англиски на македонски }
+  when: { en: "Since September 2026, Vezilka AI Factory", mk: "Од септември 2026, Vezilka AI Factory" }
+  text:
+    en: Preparing data, fine-tuning a translation model and measuring how good its translations are.
+    mk: Подготовка на податоци, дообучување модел за превод и мерење на квалитетот на преводите.
+- id: credit-risk
+  group: ongoing
+  title: { en: People and machines judging credit risk, mk: Луѓе и машини во проценка на кредитен ризик }
+  when: { en: "Since September 2026, with the University of Magdeburg", mk: "Од септември 2026, со Универзитетот во Магдебург" }
+  text:
+    en: Compares people, classical machine learning and language models, working alone and together.
+    mk: Споредба на луѓе, класично машинско учење и јазични модели, кога работат сами и заедно.

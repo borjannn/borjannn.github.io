@@ -1,0 +1,15 @@
+---
+import { say, tags, type Lang, type Text } from '../i18n';
+interface Props { entry: { group: string; title: Text; people?: Text; when?: Text; text?: Text; url?: string }; lang: Lang; brief?: boolean }
+const { entry: e, lang, brief } = Astro.props;
+const title = say(e.title, lang);
+// Paper titles stay in English on the Macedonian pages.
+const titleLang = lang === 'mk' && typeof e.title === 'string' ? 'en' : undefined;
+---
+<li class:list={{ brief }}>
+  <h3>{e.url ? <a href={e.url} lang={titleLang}>{title}</a> : <span lang={titleLang}>{title}</span>}</h3>
+  {e.text && <p>{say(e.text, lang)}</p>}
+  {!brief && e.people && <p class="meta">{say(e.people, lang).split(/(Borjan Dimeski)/).map((n) => (n === 'Borjan Dimeski' ? <b>{n}</b> : n))}</p>}
+  {e.when && <p class="meta">{say(e.when, lang)}</p>}
+  {brief && <p class="tag">{say(tags[e.group], lang)}</p>}
+</li>

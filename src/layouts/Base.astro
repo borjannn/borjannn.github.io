@@ -1,0 +1,76 @@
+---
+import '@fontsource-variable/golos-text';
+import '../styles/global.css';
+import { path, sections, ui, type Lang, type Section } from '../i18n';
+import { contactEmail, profiles } from '../site';
+
+interface Props { lang: Lang; section?: Section; title?: string; home?: boolean; missing?: boolean }
+const { lang, section, title, home, missing } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'en' ? 'mk' : 'en';
+const abs = (l: Lang) => new URL(path(l, section), Astro.site).href;
+const fullTitle = title ? `${title} | ${t.name}` : t.name;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={t.description} />
+    {missing ? <meta name="robots" content="noindex" /> : (
+      <>
+        <link rel="canonical" href={abs(lang)} />
+        <link rel="alternate" hreflang="en" href={abs('en')} />
+        <link rel="alternate" hreflang="mk" href={abs('mk')} />
+        <link rel="alternate" hreflang="x-default" href={abs('en')} />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={fullTitle} />
+        <meta property="og:description" content={t.description} />
+        <meta property="og:url" content={abs(lang)} />
+      </>
+    )}
+    <script is:inline>
+      // Runs before anything is drawn. All of global.css is switched off while data-raw is set.
+      try { if (localStorage.getItem('raw')) document.documentElement.dataset.raw = ''; } catch {}
+    </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <div class="contours"></div>
+    <header class="top wrap">
+      {/* The home page already opens with the name. */}
+      {!home && <a class="brand" href={path(lang)}>{t.name}</a>}
+      <nav aria-label={t.menu}>
+        {sections.map((s) => <a href={path(lang, s)} aria-current={s === section ? 'page' : undefined}>{t.section[s].name}</a>)}
+        <a href="/Borjan-Dimeski-CV.pdf">{t.cv}</a>
+      </nav>
+      <a class="lang" href={path(other, section)} lang={other} hreflang={other}>{ui[other].self}</a>
+      <button type="button" id="slop" data-remove={t.removeSlop} data-restore={t.restoreSlop} hidden>{t.removeSlop}</button>
+      <script is:inline>
+        {
+          const root = document.documentElement, button = document.getElementById('slop');
+          const label = () => (button.textContent = 'raw' in root.dataset ? button.dataset.restore : button.dataset.remove);
+          button.addEventListener('click', () => {
+            const raw = root.toggleAttribute('data-raw');
+            try { raw ? localStorage.setItem('raw', '1') : localStorage.removeItem('raw'); } catch {}
+            label();
+          });
+          label();
+          button.hidden = false;
+        }
+      </script>
+    </header>
+    <main id="main" class="wrap"><slot /></main>
+    <footer>
+      <div class="wrap row">
+        <h2>{t.contact}</h2>
+        <ul>
+          {contactEmail && <li><a href={`mailto:${contactEmail}`}>{contactEmail}</a></li>}
+          {profiles.map(([name, url]) => <li><a href={url}>{name}</a></li>)}
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

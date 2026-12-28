@@ -1,0 +1,95 @@
+# Groups: experience, projects, community, skills.
+- id: vezilka
+  group: experience
+  featured: true
+  title: { en: "Junior AI Engineer, Vezilka AI Factory", mk: "Помлад инженер за вештачка интелигенција, Vezilka AI Factory" }
+  when: { en: Since July 2026, mk: Од јули 2026 }
+  text:
+    en: I build AI and data systems for the public sector and for the Macedonian language, in a EuroHPC project.
+    mk: Градам системи за вештачка интелигенција и податоци за јавниот сектор и за македонскиот јазик, во проект на EuroHPC.
+- id: kodrum
+  group: experience
+  featured: true
+  title: { en: "Co-founder and tutor, Kodrum Education Center", mk: "Коосновач и предавач, Едукативен центар „Кодрум“" }
+  when: { en: Since September 2025, mk: Од септември 2025 }
+  text:
+    en: I’ve taught about 300 students over about 250 hours, in subjects such as calculus, probability and discrete structures.
+    mk: Досега предавав на околу 300 студенти, вкупно околу 250 часа, по предмети како калкулус, веројатност и дискретни структури.
+- id: inteligenta
+  group: experience
+  featured: true
+  title: { en: "Software engineering intern, Inteligenta", mk: "Практикант по софтверско инженерство, Inteligenta" }
+  when: { en: Summers of 2025 and 2026, mk: Лето 2025 и лето 2026 }
+  text:
+    en: Forecasting the output of solar plants, and the data pipelines and dashboards of an energy forecasting platform.
+    mk: Предвидување на производството на фотонапонски централи, како и податочни текови и контролни табли за платформа за енергетски прогнози.
+
+- id: rke-assistant
+  group: projects
+  featured: true
+  title: { en: An assistant for energy regulation, mk: Асистент за енергетска регулатива }
+  when: { en: "2026, for the Energy and Water Services Regulatory Commission", mk: "2026, за Регулаторната комисија за енергетика и водни услуги" }
+  text:
+    en: Answers questions in Macedonian and cites the acts it relies on. Piloted on 64 licensing acts.
+    mk: Одговара на прашања на македонски и ги наведува актите на кои се потпира. Пилот-верзијата опфати 64 акти за лиценцирање.
+- id: rke-reporting
+  group: projects
+  title: { en: Reporting on the national electricity system, mk: Извештаи за националниот електроенергетски систем }
+  when: { en: "2026, team project for the same regulator", mk: "2026, тимски проект за истата комисија" }
+  text:
+    en: A database and web application that replace emailed spreadsheets with about 1.8 million traceable measurements.
+    mk: База на податоци и веб-апликација што ги заменуваат табелите праќани по е-пошта со околу 1,8 милиони следливи мерења.
+- id: ai-literacy
+  group: projects
+  featured: true
+  title: { en: AI Literacy for Everyone, mk: "Курс „AI Literacy for Everyone“" }
+  when: "2026"
+  text:
+    en: A course I co-developed and taught in two editions, with more than 800 participants.
+    mk: Курс за писменост за вештачка интелигенција, во кој учествував како коавтор и предавач. Две изданија и повеќе од 800 учесници.
+- id: evalio
+  group: projects
+  featured: true
+  title: Evalio
+  when: "2026"
+  text:
+    en: A quiz platform that tells students why an answer was wrong, in their teacher’s words.
+    mk: Платформа за квизови што на учениците им објаснува зошто одговорот бил погрешен, со зборовите на нивниот наставник.
+  url: https://github.com/borjannn/evalio
+
+- id: eestec
+  group: community
+  title: { en: "Fundraising coordinator and event organiser, EESTEC LC Skopje", mk: "Координатор за прибирање средства и организатор на настани, EESTEC ЛК Скопје" }
+  when: { en: "Member since 2023, coordinator since 2024", mk: "Членство од 2023, координатор од 2024" }
+  text:
+    en: Sponsors and funding for more than five events, including academies in DevOps and robotics and two hackathons.
+    mk: Спонзори и средства за повеќе од пет настани, меѓу кои академии за DevOps и роботика и два хакатона.
+- id: back-2-basics
+  group: community
+  title: Back 2 Basics
+  text:
+    en: Four editions of a programming course for beginners, with about 50 to 150 participants each.
+    mk: Четири изданија на курс по програмирање за почетници, со по 50 до 150 учесници.
+- id: programmes
+  group: community
+  title: { en: International programmes, mk: Меѓународни програми }
+  text:
+    en: Istanbul (2026), Venice (2026), Oroslavje (2025) and Spain (2023).
+    mk: Истанбул (2026), Венеција (2026), Орославје (2025) и Шпанија (2023).
+
+- id: skills-ml
+  group: skills
+  title: { en: Machine learning and language, mk: Машинско учење и јазик }
+  text: { en: "PyTorch, scikit-learn, XGBoost, Hugging Face Transformers, fine-tuning, RAG, mechanistic interpretability", mk: "PyTorch, scikit-learn, XGBoost, Hugging Face Transformers, дообучување, RAG, механистичка интерпретабилност" }
+- id: skills-programming
+  group: skills
+  title: { en: Programming, mk: Програмирање }
+  text: "Python, Java, C++, C, Clojure"
+- id: skills-data
+  group: skills
+  title: { en: Data and high-performance computing, mk: Податоци и високоперформансно пресметување }
+  text: "Polars, dbt, Prefect, PostgreSQL, TimescaleDB, MPI, OpenMP, Hadoop, Spark, Flink"
+- id: skills-software
+  group: skills
+  title: { en: Software and infrastructure, mk: Софтвер и инфраструктура }
+  text: "Spring Boot, Django, FastAPI, React, Next.js, Linux, Docker, Git, GitLab CI/CD"
