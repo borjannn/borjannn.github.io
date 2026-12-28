@@ -23,7 +23,7 @@
   when: { en: Summers of 2025 and 2026, mk: Лето 2025 и лето 2026 }
   text:
     en: Forecasting the output of solar plants, and the data pipelines and dashboards of an energy forecasting platform.
-    mk: Предвидување на производството на фотонапонски централи, како и податочни текови и контролни табли за платформа за енергетски прогнози.
+    mk: Предвидување на производството на фотоволтаични централи, како и податочни текови и контролни табли за платформа за енергетски прогнози.
 
 - id: rke-assistant
   group: projects
