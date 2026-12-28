@@ -10,7 +10,7 @@
 - id: kodrum
   group: experience
   featured: true
-  title: { en: "Co-founder and tutor, Kodrum Education Center", mk: "Коосновач и предавач, Едукативен центар „Кодрум“" }
+  title: { en: "Co-founder and tutor, Kodrum Education Center", mk: "Еден од основачите и предавач, Едукативен центар „Кодрум“" }
   when: { en: Since September 2025, mk: Од септември 2025 }
   text:
     en: I’ve taught about 300 students over about 250 hours, in subjects such as calculus, probability and discrete structures.
