@@ -88,8 +88,8 @@ export const ui = {
         lead: 'I’m a computer science student and AI engineer. I’m interested in mathematics, large language models and their applications.',
       },
       academic: {
-        name: 'Academic',
-        all: 'All academic work',
+        name: 'Studies',
+        all: 'More from my studies',
         lead: 'I’m finishing a computer science degree at FINKI in Skopje, where I am also a laboratory teaching assistant.',
       },
       professional: {
