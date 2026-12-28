@@ -50,7 +50,7 @@
   when: "2026"
   text:
     en: Graph neural networks that predict how severe the interaction between two drugs is. They beat the challenge’s reference solution in cross-validation.
-    mk: Графовски невронски мрежи што предвидуваат колку е сериозна интеракцијата меѓу два лека. При вкрстена валидација се подобри од референтното решение на предизвикот.
+    mk: Граф невронски мрежи што предвидуваат колку е сериозна интеракцијата меѓу два лека. При вкрстена валидација се подобри од референтното решение на предизвикот.
 - id: er-grader
   group: projects
   featured: true
