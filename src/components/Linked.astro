@@ -1,0 +1,6 @@
+---
+// Text in which every mention of Kodrum links to its site.
+import { kodrum } from '../site';
+const { text } = Astro.props as { text: string };
+---
+{text.split(/(Kodrum|Кодрум)/).map((part, i) => (i % 2 ? <a href={kodrum}>{part}</a> : part))}

@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Entry from '../../components/Entry.astro';
+import Linked from '../../components/Linked.astro';
 import portrait from '../../assets/portrait.png';
 import { entries, langParam, langs, path, sections, ui, type Lang } from '../../i18n';
 
@@ -20,7 +21,7 @@ const parts = await Promise.all(sections.map(async (s) => ({ s, items: (await en
     <Image src={portrait} alt={t.portrait} width={413} height={470} fit="cover" position="bottom" quality="high" loading="eager" />
   </div>
   <ul class="facts" aria-label={t.factsLabel}>
-    {t.facts.map(([figure, text]) => <li><strong>{figure}</strong> <span>{text}</span></li>)}
+    {t.facts.map(([figure, text]) => <li><strong>{figure}</strong> <span><Linked text={text} /></span></li>)}
   </ul>
   {parts.map(({ s, items }) => (
     <section class="gallery" aria-labelledby={s}>

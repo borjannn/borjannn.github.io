@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Entry from '../../components/Entry.astro';
+import Linked from '../../components/Linked.astro';
 import { entries, groups, langParam, langs, sections, ui, type Lang, type Section } from '../../i18n';
 
 export const getStaticPaths = () =>
@@ -14,7 +15,7 @@ if (lost) throw new Error(`Unknown group "${lost.group}" for "${lost.id}" in src
 <Base lang={lang} section={section} title={t.name}>
   <div class="title">
     <h1>{t.name}</h1>
-    <p class="lead">{t.lead}</p>
+    <p class="lead"><Linked text={t.lead} /></p>
   </div>
   {Object.entries(groups[section]).map(([key, name]) => (
     <section class="row">
