@@ -15,7 +15,7 @@
   group: awards
   title: { en: First of 998 students in my generation, mk: Прво место меѓу 998 студенти во генерацијата }
   when: { en: November 2026, mk: Ноември 2026 }
-  text: { en: "Ranked by grade average, which is 10.00 out of 10.", mk: "Рангирање според просекот, кој изнесува 10,00." }
+  text: { en: Ranked by grade average., mk: Рангирање според просекот. }
 - id: finki-award
   group: awards
   title: { en: FINKI Award for Outstanding Academic Achievement, mk: Признание од ФИНКИ за исклучителен академски успех }

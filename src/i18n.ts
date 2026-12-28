@@ -75,7 +75,6 @@ export const ui = {
     factsLabel: 'In short',
     facts: [
       ['1st', 'of 998 students in my generation'],
-      ['10.00', 'grade average, out of 10'],
       ['7', 'papers published or accepted in 2026'],
       ['~300', 'students tutored at Kodrum'],
     ],
@@ -119,7 +118,6 @@ export const ui = {
     factsLabel: 'Накратко',
     facts: [
       ['1.', 'место меѓу 998 студенти во генерацијата'],
-      ['10,00', 'просек на студиите'],
       ['7', 'објавени или прифатени трудови во 2026'],
       ['~300', 'студенти на часовите во „Кодрум“'],
     ],
