@@ -86,7 +86,9 @@ const parts = await Promise.all(sections.map(async (s) => ({ s, items: (await en
     });
     slides.addEventListener('pointerenter', (e) => { held = e.pointerType === 'mouse'; });
     slides.addEventListener('pointerleave', () => { held = false; });
-    slides.addEventListener('focusin', () => { held = slides.matches(':focus-visible, :has(:focus-visible)'); });
+    slides.addEventListener('focusin', (e) => { held = (e.target as HTMLElement).matches(':focus-visible'); });
+    // A tap on a card stops it, as there is no mouse to rest there.
+    slides.addEventListener('click', () => move(false));
     slides.addEventListener('focusout', () => { held = false; });
     slides.addEventListener('scroll', sync, { passive: true });
     // Snapping would fight the slow movement, so it only comes back once someone has scrolled. Pausing alone just freezes it.

@@ -13,7 +13,7 @@
   title: { en: "Co-founder and tutor, Kodrum Education Center", mk: "Еден од основачите и предавач, Едукативен центар „Кодрум“" }
   when: { en: Since September 2025, mk: Од септември 2025 }
   text:
-    en: I’ve taught about 300 students over about 250 hours, in subjects such as calculus, probability and discrete structures.
+    en: I’ve taught about 300 students so far, in university-level subjects such as calculus, probability and statistics, discrete mathematics and information theory.
     mk: Досега имам предавано на околу 300 студенти, на предмети на факултетско ниво како калкулус, веројатност и статистика, дискретна математика, теорија на информации...
   url: https://kodrum.mk/
 - id: inteligenta
@@ -46,7 +46,7 @@
   title: { en: AI Literacy for Everyone, mk: "Курс „AI Literacy for Everyone“" }
   when: "2026"
   text:
-    en: A course I co-developed and taught in two editions, with more than 800 participants.
+    en: A course I co-authored. Two editions and more than 800 participants.
     mk: Курс за писменост за вештачка интелигенција, во кој учествував како коавтор. Две изданија и повеќе од 800 учесници.
 - id: evalio
   group: projects

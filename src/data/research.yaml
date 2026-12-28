@@ -56,7 +56,7 @@
   people: Borjan Dimeski, Borjan Gjorgjievski, Dimitar Peshevski
   when: { en: "ICT Innovations 2026, Struga, workshop paper", mk: "ICT Innovations 2026, Струга, труд на работилница" }
   text:
-    en: Turns public instruction datasets into training data for Macedonian language models.
+    en: Public instruction corpora are normalised, translated and prepared as training data for Macedonian language models.
     mk: Јавни инструкциски корпуси се нормализираат, преведуваат и спремаат како податоци за обука на македонски јазични модели.
 - id: educational-content
   group: forthcoming

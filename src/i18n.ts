@@ -58,6 +58,7 @@ export const ui = {
   en: {
     name: 'Borjan Dimeski',
     self: 'English',
+    short: 'EN',
     description:
       'Borjan Dimeski is a computer science student and AI engineer in Skopje. Research on language models, teaching, and AI systems for the public sector.',
     skip: 'Skip to content',
@@ -101,6 +102,7 @@ export const ui = {
   mk: {
     name: 'Борјан Димески',
     self: 'Македонски',
+    short: 'МК',
     description:
       'Борјан Димески е студент по компјутерски науки и инженер за вештачка интелигенција во Скопје. Истражување на јазични модели, настава и системи за јавниот сектор.',
     skip: 'Кон содржината',

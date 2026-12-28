@@ -36,17 +36,16 @@ const fullTitle = title ? `${title} | ${t.name}` : t.name;
     </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
-  <body>
+  <body class={home ? 'home' : undefined}>
     <a class="skip" href="#main">{t.skip}</a>
     <div class="contours"></div>
     <header class="top wrap">
-      {/* The home page already opens with the name. */}
-      {!home && <a class="brand" href={path(lang)}>{t.name}</a>}
+      <a class="brand" href={path(lang)}>{t.name}</a>
       <nav aria-label={t.menu}>
         {sections.map((s) => <a href={path(lang, s)} aria-current={s === section ? 'page' : undefined}>{t.section[s].name}</a>)}
         <a href="/Borjan-Dimeski-CV.pdf">{t.cv}</a>
       </nav>
-      <a class="lang" href={path(other, section)} lang={other} hreflang={other}>{ui[other].self}</a>
+      <a class="lang" data-short={ui[other].short} href={path(other, section)} lang={other} hreflang={other}>{ui[other].self}</a>
       <button type="button" id="slop" data-remove={t.removeSlop} data-restore={t.restoreSlop} hidden>{t.removeSlop}</button>
       <script is:inline>
         {
