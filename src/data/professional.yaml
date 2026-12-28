@@ -2,7 +2,7 @@
 - id: vezilka
   group: experience
   featured: true
-  title: { en: "Junior AI Engineer, Vezilka AI Factory", mk: "Помлад инженер за вештачка интелигенција, Vezilka AI Factory" }
+  title: { en: "Junior AI Engineer, Vezilka AI Factory", mk: "Јуниор инженер за вештачка интелигенција, Vezilka AI Factory" }
   when: { en: Since July 2026, mk: Од јули 2026 }
   text:
     en: I build AI and data systems for the public sector and for the Macedonian language, in a EuroHPC project.
