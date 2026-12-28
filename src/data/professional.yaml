@@ -14,7 +14,7 @@
   when: { en: Since September 2025, mk: Од септември 2025 }
   text:
     en: I’ve taught about 300 students over about 250 hours, in subjects such as calculus, probability and discrete structures.
-    mk: Досега предавав на околу 300 студенти, вкупно околу 250 часа, по предмети како калкулус, веројатност и дискретни структури.
+    mk: Досега имам предавано на околу 300 студенти, на предмети на факултетско ниво како калкулус, веројатност и статистика, дискретна математика, теорија на информации...
   url: https://kodrum.mk/
 - id: inteligenta
   group: experience
