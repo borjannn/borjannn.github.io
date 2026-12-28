@@ -47,7 +47,7 @@
   when: "2026"
   text:
     en: A course I co-developed and taught in two editions, with more than 800 participants.
-    mk: Курс за писменост за вештачка интелигенција, во кој учествував како коавтор и предавач. Две изданија и повеќе од 800 учесници.
+    mk: Курс за писменост за вештачка интелигенција, во кој учествував како коавтор. Две изданија и повеќе од 800 учесници.
 - id: evalio
   group: projects
   featured: true
